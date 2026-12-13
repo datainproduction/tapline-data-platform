@@ -1,2 +1,12 @@
-# tapline-data-platform
-The data platform for Tapline Coffee, a fictional coffee chain. Built step by step in the free YouTube course "Data Engineering From Zero" by Data In Production.
+# Tapline Data Platform
+
+The project behind the free YouTube course "Data Engineering From Zero" by Data In Production.
+
+Tapline Coffee is a fictional coffee chain with 420 stores. In this course we build its data platform step by step: sources, landing, bronze, silver, gold, reports, and the rules that make the data ready for AI.
+
+This repo starts almost empty. Every episode adds to it.
+
+- Watch the course: [playlist link]
+- Follow the work: [project board link]
+
+Tapline Coffee is not a real company. All data in this repo is made up.
